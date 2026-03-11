@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-09T15:03:36 IST" name="Suite" finished-at="2026-03-09T15:05:10 IST" duration-ms="94146">
+    <groups>
+    </groups>
+    <test started-at="2026-03-09T15:03:36 IST" name="Test" finished-at="2026-03-09T15:05:10 IST" duration-ms="94146">
+      <class name="amazonTestCases.TestCases_3_AmazonSearch">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:amazonTestCases.TestCases_3_AmazonSearch@4fb61f4a]" started-at="2026-03-09T15:04:13 IST" name="launch" finished-at="2026-03-09T15:04:18 IST" duration-ms="5099" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="searchProduct()[pri:0, instance:amazonTestCases.TestCases_3_AmazonSearch@4fb61f4a]" started-at="2026-03-09T15:04:18 IST" name="searchProduct" finished-at="2026-03-09T15:04:37 IST" duration-ms="19498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchProduct -->
+      </class> <!-- amazonTestCases.TestCases_3_AmazonSearch -->
+      <class name="amazonTestCases.TestCases_1_AmazonLogin">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:amazonTestCases.TestCases_1_AmazonLogin@1ea9f6af]" started-at="2026-03-09T15:03:36 IST" name="launch" finished-at="2026-03-09T15:03:42 IST" duration-ms="5513" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="loginWithValidCred()[pri:0, instance:amazonTestCases.TestCases_1_AmazonLogin@1ea9f6af]" started-at="2026-03-09T15:03:42 IST" name="loginWithValidCred" finished-at="2026-03-09T15:03:48 IST" duration-ms="6156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithValidCred -->
+      </class> <!-- amazonTestCases.TestCases_1_AmazonLogin -->
+      <class name="amazonTestCases.TestCases_4_AmazonAddToCart">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:amazonTestCases.TestCases_4_AmazonAddToCart@4fb0f2b9]" started-at="2026-03-09T15:04:42 IST" name="launch" finished-at="2026-03-09T15:04:48 IST" duration-ms="6458" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="addToCartProduct()[pri:0, instance:amazonTestCases.TestCases_4_AmazonAddToCart@4fb0f2b9]" started-at="2026-03-09T15:04:48 IST" name="addToCartProduct" finished-at="2026-03-09T15:05:10 IST" duration-ms="21677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartProduct -->
+      </class> <!-- amazonTestCases.TestCases_4_AmazonAddToCart -->
+      <class name="amazonTestCases.TestCases_2_AmazonLogin_Logout">
+        <test-method is-config="true" signature="launch(java.lang.String)[pri:0, instance:amazonTestCases.TestCases_2_AmazonLogin_Logout@3e58a80e]" started-at="2026-03-09T15:03:48 IST" name="launch" finished-at="2026-03-09T15:03:55 IST" duration-ms="6996" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launch -->
+        <test-method signature="loginwithValidCredential()[pri:0, instance:amazonTestCases.TestCases_2_AmazonLogin_Logout@3e58a80e]" started-at="2026-03-09T15:03:55 IST" name="loginwithValidCredential" finished-at="2026-03-09T15:04:12 IST" duration-ms="17341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginwithValidCredential -->
+      </class> <!-- amazonTestCases.TestCases_2_AmazonLogin_Logout -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
